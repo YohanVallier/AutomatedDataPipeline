@@ -1,4 +1,4 @@
-🌐 **Language / Idioma:** [🇺🇸 English]() | [🇧🇷 Português]()
+**Language / Idioma:** [English]() | [Português]()
 
 # Sales and Inventory Consolidation Pipeline
 

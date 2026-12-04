@@ -6,7 +6,7 @@ normalization, consolidation and summary table builders.
 
 from __future__ import annotations
 
-from my_project.core.data_processing import (
+from sales_stock_merger.core.data_processing import (
     build_critical_stock_summary,
     build_sales_by_branch_summary,
     consolidate_frames,

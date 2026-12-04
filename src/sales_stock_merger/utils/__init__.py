@@ -5,7 +5,7 @@ Exposes helper functions used across the project.
 
 from __future__ import annotations
 
-from my_project.utils.helpers import (
+from sales_stock_merger.utils.helpers import (
     ensure_directory,
     safe_divide,
     slugify,

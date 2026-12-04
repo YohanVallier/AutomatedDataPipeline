@@ -200,7 +200,7 @@ def caplog_handler() -> Iterator[logging.Handler]:
         A :class:`logging.Handler` whose records can be inspected via
         ``handler.records`` (attached dynamically).
     """
-    logger = logging.getLogger("my_project")
+    logger = logging.getLogger("sales_stock_merger")
     handler = logging.Handler()
     records: list[logging.LogRecord] = []
     handler.emit = records.append  # type: ignore[method-assign]

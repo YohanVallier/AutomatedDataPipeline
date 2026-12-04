@@ -23,18 +23,18 @@ from typing import TYPE_CHECKING
 
 import pandas as pd
 
-from my_project.core.data_processing import (
+from sales_stock_merger.core.data_processing import (
     build_critical_stock_summary,
     build_sales_by_branch_summary,
     consolidate_frames,
     normalize_dataframe,
 )
-from my_project.services.file_service import (
+from sales_stock_merger.services.file_service import (
     export_report,
     find_input_files,
     read_data_file,
 )
-from my_project.services.logging_service import setup_logging
+from sales_stock_merger.services.logging_service import setup_logging
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
     from config.settings import Settings

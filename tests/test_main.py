@@ -1,6 +1,6 @@
 """Unit tests for the main orchestration module.
 
-These tests exercise :func:`my_project.main.run_pipeline` and the internal
+These tests exercise :func:`sales_stock_merger.main.run_pipeline` and the internal
 ``_process_single_file`` helper using temporary directories and synthetic
 input files. They verify the happy path, fault tolerance, and error handling
 of the end-to-end pipeline.
@@ -14,7 +14,7 @@ import pandas as pd
 import pytest
 from config.settings import Settings
 
-from my_project.main import _process_single_file, main, run_pipeline
+from sales_stock_merger.main import _process_single_file, main, run_pipeline
 
 # ---------------------------------------------------------------------------
 # Fixtures
@@ -261,7 +261,7 @@ def test_run_pipeline_with_only_empty_files(settings: Settings, empty_csv: Path)
 def test_main_returns_int(monkeypatch: pytest.MonkeyPatch) -> None:
     """``main`` returns an integer exit code."""
     monkeypatch.setattr(
-        "my_project.main.run_pipeline",
+        "sales_stock_merger.main.run_pipeline",
         lambda settings=None: 0,
     )
     assert main() == 0
@@ -273,7 +273,7 @@ def test_main_handles_keyboard_interrupt(monkeypatch: pytest.MonkeyPatch) -> Non
     def _raise(settings: object = None) -> int:
         raise KeyboardInterrupt
 
-    monkeypatch.setattr("my_project.main.run_pipeline", _raise)
+    monkeypatch.setattr("sales_stock_merger.main.run_pipeline", _raise)
     assert main() == 130
 
 
@@ -283,5 +283,5 @@ def test_main_handles_unexpected_exception(monkeypatch: pytest.MonkeyPatch) -> N
     def _raise(settings: object = None) -> int:
         raise RuntimeError("boom")
 
-    monkeypatch.setattr("my_project.main.run_pipeline", _raise)
+    monkeypatch.setattr("sales_stock_merger.main.run_pipeline", _raise)
     assert main() == 2

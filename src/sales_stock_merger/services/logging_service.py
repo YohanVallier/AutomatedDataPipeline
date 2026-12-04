@@ -21,7 +21,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from config.settings import Settings
 
 # Root logger name used across the application.
-LOGGER_NAME: Final[str] = "my_project"
+LOGGER_NAME: Final[str] = "sales_stock_merger"
 
 # Default log format.
 _LOG_FORMAT: Final[str] = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
@@ -32,7 +32,7 @@ _MAX_BYTES: Final[int] = 5 * 1024 * 1024  # 5 MB
 _BACKUP_COUNT: Final[int] = 3
 
 # Marker attribute used to detect handlers installed by this module.
-_HANDLER_MARKER: Final[str] = "_my_project_handler"
+_HANDLER_MARKER: Final[str] = "_sales_stock_merger_handler"
 
 
 def _resolve_level(level: object) -> int:

@@ -52,7 +52,7 @@ jobs:
         run: ruff check src tests
 
       - name: Run mypy (static typing)
-        run: mypy src/my_project
+        run: mypy src/sales_stock_merger
 
   test:
     name: Tests (Python ${{ matrix.python-version }})
@@ -83,7 +83,7 @@ jobs:
 
       - name: Run pytest with coverage
         run: |
-          pytest --cov=src/my_project --cov-report=term-missing --cov-report=xml
+          pytest --cov=src/sales_stock_merger --cov-report=term-missing --cov-report=xml
 
       - name: Upload coverage report
         if: matrix.python-version == '3.12'

@@ -3,14 +3,14 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "my-project"
+name = "sales_stock_merger"
 version = "0.1.0"
 description = "Pipeline de automação local para consolidação de arquivos Excel de vendas e estoque."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "My Project Team", email = "team@example.com" },
+    { name = "Yohan Vallier", email = "yohanvallier01@gmail.com" },
 ]
 keywords = ["etl", "pandas", "excel", "automation", "consolidation"]
 classifiers = [
@@ -37,15 +37,16 @@ dev = [
     "pytest-cov>=4.1.0",
 ]
 
+[project.urls]
+Repository = "https://github.com/YohanVallier/AutomatedDataPipeline"
+Issues = "https://github.com/YohanVallier/AutomatedDataPipeline/issues"
+
 [project.scripts]
-my-project = "my_project.main:main"
+merger = "sales_stock_merger.main:main"
 
 [tool.setuptools]
-package-dir = { "" = "src" }
-
-[tool.setuptools.packages.find]
-where = ["src"]
-include = ["my_project*"]
+package-dir = { "" = "src", "config" = "config" }
+packages = ["config", "sales_stock_merger"]
 
 [tool.pytest.ini_options]
 minversion = "7.0"
@@ -58,7 +59,7 @@ python_functions = ["test_*"]
 
 
 [tool.coverage.run]
-source = ["src/my_project"]
+source = ["src/sales_stock_merger"]
 branch = true
 
 [tool.coverage.report]
@@ -74,7 +75,7 @@ warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
 ignore_missing_imports = true
-files = ["src/my_project"]
+files = ["src/sales_stock_merger"]
 
 [tool.ruff]
 line-length = 100

@@ -99,7 +99,7 @@ O que já existe no código é a parte difícil: encoding, separador, locale bra
 
 - E-mail: yohanvallier01@gmail.com
 - WhatsApp: https://wa.me/5521965156704
-- LinkedIn: https://www.linkedin.com/in/yohan-vallier-895a342b7
+- LinkedIn: https://www.linkedin.com/in/yohan-vallier
 - Site: https://yohanvallier.github.io/VALLIERFLUX/
 
 Licença: MIT (`LICENSE`).
